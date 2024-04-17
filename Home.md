@@ -1,6 +1,6 @@
-**Hola! Esta es mi JavaDoc wiki! **
+Hola! Esta es mi JavaDoc wiki!
 
-Comencemos con un poquito de **historia **sobre Java...
+Comencemos con un poquito de historia sobre Java...
 
 James Gosling, Patrick Naughton, Chris Warth, Ed Frank y Mike Sheridan concibieron Java en
 Sun Microsystems en 1991. A este lenguaje se le llamó inicialmente “Oak” pero se le renombró “Java”
