@@ -28,7 +28,9 @@ por el sistema de Java en tiempo de ejecución. A dicho sistema se le denomina m
 (Java Virtual Machina, JVM), es decir, la máquina virtual de Java es un intérprete de código de bytes.
 Esto puede resultarle un poco sorprendente. Como sabe, la mayor parte de los lenguajes modernos,
 como C++, están diseñados para la compilación, no la interpretación (sobre todo debido a problemas de
-desempeño). Sin embargo, el hecho de que un programa de Java se ejecute en la JVM ayuda a resolver
+desempeño). 
+
+Sin embargo, el hecho de que un programa de Java se ejecute en la JVM ayuda a resolver
 los principales problemas relacionados con los programas descargados en Internet. He aquí por qué.
 La traducción de un programa de Java en código de bytes facilita la ejecución de un programa
 en una gran variedad de entornos. La razón es sencilla: sólo la máquina virtual de Java necesita
@@ -39,10 +41,12 @@ de bytes de Java. Si se compilara un programa de Java en código nativo, entonce
 diferentes versiones del mismo programa para cada tipo de CPU conectado a Internet. Claro está que
 ésta no es una solución factible. Por lo tanto, la interpretación del código de bytes es la manera más
 fácil de crear programas realmente portables.
+
 El hecho de que un programa de Java sea interpretado ayuda también a que sea seguro. Debido a
 que la ejecución de todos los programas de Java está bajo el control de la JVM, ésta puede contener
 al programa y evitar que genere efectos colaterales fuera del sistema. La seguridad se mejora también
 con ciertas restricciones del lenguaje.
+
 Por lo general, cuando se interpreta un programa, éste se ejecuta de manera sustancialmente más lenta
 de lo que lo que se ejecutaría si se compilara en código ejecutable. Sin embargo, con Java la diferencia
 entre ambos códigos no es muy grande: el uso de un código de bytes permite que el sistema de Java en
@@ -50,10 +54,11 @@ tiempo de ejecución ejecute el programa mucho más rápido de lo que se esperar
 Aunque Java se diseñó para la interpretación, técnicamente nada impide que compile al vuelo el
 código de bytes en código nativo. Por tal motivo, Sun empezó proporcionando su tecnología HotSpot
 poco después del lanzamiento inicial de Java. HotSpot proporciona un compilador JIT (Just In Time,
-justo a tiempo) para el código de bytes. Cuando un compilador JIT es parte de la JVM compila, en
-tiempo real, el código de bytes en código ejecutable, parte por parte, de acuerdo con la demanda. Es
-importante comprender que no es posible compilar todo un programa de Java en código ejecutable de
-una sola vez debido a que Java realiza varias comprobaciones que sólo pueden realizarse en tiempo de
+justo a tiempo) para el código de bytes. 
+
+Cuando un compilador JIT es parte de la JVM compila, en tiempo real, el código de bytes en código ejecutable, parte por parte, 
+de acuerdo con la demanda. Es importante comprender que no es posible compilar todo un programa de Java en código 
+ejecutable de una sola vez debido a que Java realiza varias comprobaciones que sólo pueden realizarse en tiempo de
 ejecución. En cambio, el JIT compila el código conforme se requiera durante la ejecución. Más aún,
 no todas las secuencias del código de bytes están compiladas (sólo aquéllas que se beneficiarán con la
 compilación). El código restante simplemente se interpreta. Sin embargo, el método de justo a tiempo
